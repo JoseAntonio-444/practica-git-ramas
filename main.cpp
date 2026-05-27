@@ -1,8 +1,11 @@
 #include <iostream>
 using namespace std;
 
-int main() {
-    cout << "--- Proyecto de Practica de Git ---" << endl;
-    cout << "Hola, este es un proyecto de practica de Git." << endl;
+int sumar(int a, int b ){ 
+    return a + b;
+}
+int main () {
+    cout << "---Proyecto de Practica en Git ---" << endl;
+    cout << "La suma es: " << sumar(5,5) << endl;
     return 0;
 }
